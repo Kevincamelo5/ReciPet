@@ -1,0 +1,25 @@
+.loading-screen {
+    position: fixed;
+    inset: 0;
+    background: linear-gradient(135deg, #4c4c4c 0%, #4c4c4c, 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+    color: wheat;
+    font-family: 'Times New Roman', Times, serif;
+    animation: fadeOut 0.5s ease 2.5 forwards;
+}
+
+@keyframes fadeOut {
+    to {
+        opacity: 0;
+        pointer-events: none;
+    }
+}
+
+/* ======= SVG Animation ================ */
+.logo-container {
+    width: 140px;
+}
